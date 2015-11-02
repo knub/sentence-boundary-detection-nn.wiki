@@ -7,4 +7,8 @@
     * Shallow model, but can process large datasets
     * N previous Words are translated via 1-V-Mapping
   * [Efficient Estimation of Word Representations in Vector Space](http://arxiv.org/pdf/1301.3781.pdf)
-  * 
+  * Read https://code.google.com/p/word2vec/
+
+#### 02.11.
+* Read through `distance.c` in word2vec to understand word2vec binary format
+* Write Python program to read word vectors
