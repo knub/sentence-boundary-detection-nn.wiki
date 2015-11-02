@@ -18,3 +18,16 @@
 
 * Understand `distance.c`, implement Python program to read word vectors
 * Explore how to use NLTK for POS tagging
+
+#### Tanja
+
+* Read https://code.google.com/p/word2vec/
+* Raad some papers
+* Write Python script to parse xml and ASR transcript files
+* Write Python script to create basic training instances using a sliding window
+
+#### Ricarda
+
+* Read papers to get familiar with Deep Learning
+* Write Python script to parse xml and ASR transcript files
+* Write Python script to create basic training instances using a sliding window
