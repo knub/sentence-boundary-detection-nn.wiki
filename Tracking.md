@@ -13,3 +13,8 @@
 * Read through `distance.c` in word2vec to understand word2vec binary format
 * Write Python program to read word vectors with Joseph
 * Set up virtual python environment on server
+
+#### Joseph
+
+* Understand `distance.c`, implement Python program to read word vectors
+* Explore how to use NLTK for POS tagging
