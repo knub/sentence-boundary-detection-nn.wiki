@@ -14,6 +14,11 @@
 * Write Python program to read word vectors with Joseph
 * Set up virtual python environment on server
 
+##### 09.11.
+* Basic network, and experiment infrastructure
+* Write glue code connecting sentence files, sliding window and level db creation
+* Run first experiment on server
+
 #### Joseph
 
 * Read https://code.google.com/p/word2vec/
