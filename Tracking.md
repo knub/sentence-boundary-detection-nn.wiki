@@ -33,3 +33,5 @@
 * Read papers to get familiar with Deep Learning
 * Write Python script to parse xml and ASR transcript files
 * Write Python script to create basic training instances using a sliding window
+
+* Refactor script for creating trainings instaces
