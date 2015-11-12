@@ -17,7 +17,10 @@
 ##### 09.11.
 * Basic network, and experiment infrastructure
 * Write glue code connecting sentence files, sliding window and level db creation
-* Run first experiment on server
+
+##### 12.11.
+* Create databases, run first experiment on server
+* Caffe Multi-class Precision and Recall
 
 #### Joseph
 
@@ -31,6 +34,7 @@
 * Raad some papers
 * Write Python script to parse xml and ASR transcript files
 * Write Python script to create basic training instances using a sliding window
+* Caffe Multi-class Precision and Recall
 
 #### Ricarda
 
