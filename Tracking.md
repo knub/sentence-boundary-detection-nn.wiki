@@ -34,7 +34,9 @@
 * Raad some papers
 * Write Python script to parse xml and ASR transcript files
 * Write Python script to create basic training instances using a sliding window
+* Write training instances to leveldb script
 * Caffe Multi-class Precision and Recall
+* Pipeline work
 
 #### Ricarda
 
