@@ -27,6 +27,9 @@
 * Read https://code.google.com/p/word2vec/
 * Understand `distance.c`, implement Python program to read word vectors
 * Explore how to use NLTK for POS tagging
+* Write python script for demo show cases
+* Documentation of demo script
+* Net configuration script
 
 #### Tanja
 
