@@ -51,3 +51,4 @@
 * Write Python script to create basic training instances using a sliding window
 * Refactor script for creating trainings instances and work on pipeline to create instances
 * Write python script for demo show cases
+* Use POS-Tags as features
