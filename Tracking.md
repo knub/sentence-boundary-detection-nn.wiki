@@ -42,6 +42,9 @@
 * Caffe Multi-class Precision and Recall
 * Pipeline work
 * Use POS-Tags as features
+* Introduced a flag to turn on/off POS-Tagging
+* Use parameters from config file
+* Refactoring the input parser
 
 #### Ricarda
 
