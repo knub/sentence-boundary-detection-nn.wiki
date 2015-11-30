@@ -30,6 +30,10 @@
 * Write python script for demo show cases
 * Documentation of demo script
 * Net configuration script
+* PlainText parser
+* Unify python paths and working directory
+* Help messages + README for python script folder
+* Generator usage
 
 #### Tanja
 
@@ -55,3 +59,5 @@
 * Refactor script for creating trainings instances and work on pipeline to create instances
 * Write python script for demo show cases
 * Use POS-Tags as features
+* LineParser implemented
+* Generator usage
