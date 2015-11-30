@@ -50,6 +50,7 @@
 * Introduced a flag to turn on/off POS-Tagging
 * Use parameters from config file
 * Refactoring the input parser
+* Web Demo
 
 #### Ricarda
 
