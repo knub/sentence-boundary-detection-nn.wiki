@@ -51,6 +51,9 @@
 * Use parameters from config file
 * Refactoring the input parser
 * Web Demo
+* Presentation
+* Debugging our net/architecture/code for issuse regarding our low precision and recall
+* Several trainings to get the baseline
 
 #### Ricarda
 
