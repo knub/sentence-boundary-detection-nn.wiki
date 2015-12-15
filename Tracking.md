@@ -54,6 +54,8 @@
 * Presentation
 * Debugging our net/architecture/code for issuse regarding our low precision and recall
 * Several trainings to get the baseline
+* Converting xml and txt files into line format. POS Tags can be preprocessed and written to disk.
+* Main program gets only a config file as argument
 
 #### Ricarda
 
