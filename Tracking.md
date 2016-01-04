@@ -56,6 +56,10 @@
 * Several trainings to get the baseline
 * Converting xml and txt files into line format. POS Tags can be preprocessed and written to disk.
 * Main program gets only a config file as argument
+* Refactroing of line parser
+* Preprocessing of POS-Tagging: Write data files with POS tags
+* Refactroing of sliding window: Punctuation pos can be at any position 
+* Debugging of Word2Vec: Use Float32 instead of Float64
 
 #### Ricarda
 
