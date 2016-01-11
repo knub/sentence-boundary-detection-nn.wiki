@@ -60,6 +60,7 @@
 * Preprocessing of POS-Tagging: Write data files with POS tags
 * Refactroing of sliding window: Punctuation pos can be at any position 
 * Debugging of Word2Vec: Use Float32 instead of Float64
+* Parse ctm files for generating accoustic training instances.
 
 #### Ricarda
 
