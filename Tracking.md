@@ -78,3 +78,4 @@
 * Use POS-Tags as features
 * LineParser implemented
 * Generator usage to reduce memory consumption
+* Script to collect experiment results
