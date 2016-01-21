@@ -35,6 +35,11 @@
 * Help messages + README for python script folder
 * Generator usage to reduce memory consumption
 * Progress for training instance generation and parsing adapted
+* Python path problems fixed
+* Initial LSTM testing
+* Initial paper stub
+* Parameter evaluation script improved
+* Chart for harmonic mean
 
 #### Tanja
 
