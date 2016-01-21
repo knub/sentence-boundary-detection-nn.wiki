@@ -36,6 +36,7 @@
 * Generator usage to reduce memory consumption
 * Progress for training instance generation and parsing adapted
 * Python path problems fixed
+* Config file
 * Initial LSTM testing
 * Initial paper stub
 * Parameter evaluation script improved
