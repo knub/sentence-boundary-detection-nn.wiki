@@ -39,8 +39,9 @@
 * Config file
 * Initial LSTM testing
 * Initial paper stub
-* Parameter evaluation script improved
+* Parameter evaluation script improved and generalized
 * Chart for harmonic mean
+* Help Ricarda with error fixing for demo model selection
 
 #### Tanja
 
@@ -80,3 +81,4 @@
 * LineParser implemented
 * Generator usage to reduce memory consumption
 * Script to collect experiment results
+* Web demo model selection
