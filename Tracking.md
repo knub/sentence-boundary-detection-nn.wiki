@@ -68,6 +68,12 @@
 * Refactroing of sliding window: Punctuation pos can be at any position 
 * Debugging of Word2Vec: Use Float32 instead of Float64
 * Parse ctm files for generating accoustic training instances.
+* Parse pitch and energy files. Create pitch and energy features for the audio model.
+* Include audio model into web demo
+* Implement first basic fusion
+* Major refactoring of web demo backend
+* Implement evaluation of fusion
+* Final presentation
 
 #### Ricarda
 
