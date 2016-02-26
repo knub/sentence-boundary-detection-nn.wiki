@@ -74,6 +74,7 @@
 * Major refactoring of web demo backend
 * Implement evaluation of fusion
 * Final presentation
+* Paper
 
 #### Ricarda
 
