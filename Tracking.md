@@ -22,6 +22,7 @@
 * Create databases, run first experiment on server
 * Caffe Multi-class Precision and Recall
 
+_From here I forgot to do the daily tracking, below is a summary of the remaining project._
 
 * Caffe Multi-class Precision and Recall
 * Debug memory consumption in word2vec
