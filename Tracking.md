@@ -98,3 +98,8 @@
 * Generator usage to reduce memory consumption
 * Script to collect experiment results
 * Web demo model selection
+* Demo writing results to file
+* Demo choose input text from existing files
+* Setup Demo on Server and fix availablility from outside
+* Write guide for demo setup
+* Paper
