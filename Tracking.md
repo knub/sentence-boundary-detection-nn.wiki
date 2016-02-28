@@ -34,14 +34,23 @@
 * Unify python paths and working directory
 * Help messages + README for python script folder
 * Generator usage to reduce memory consumption
+* Intermediate presentation
 * Progress for training instance generation and parsing adapted
 * Python path problems fixed
 * Config file
 * Initial LSTM testing
 * Initial paper stub
 * Parameter evaluation script improved and generalized
-* Chart for harmonic mean
+* Chart for harmonic mean, comparison of different features
 * Help Ricarda with error fixing for demo model selection
+* Backwards compatibility of config files
+* Convenience download script for downloading all model files needed for demo from server
+* Try batch processing for speed up of demo (unsuccessful - reverted)
+* Initial fusion methods and class structure, evaluation of these done by Stefan
+* Refactoring for improved readability and versatility of Javascript Code
+* Improved and revised readme file with Ricarda
+* Fix Acoustic Model Index Conversion
+* Paper: Worked on introduction, conclusion, demo sections 
 
 #### Tanja
 
