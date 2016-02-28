@@ -25,21 +25,21 @@
 _From here I forgot to do the daily tracking, below is a summary of the remaining project._
 
 * Caffe Multi-class Precision and Recall
-* Debug memory consumption in word2vec
+* Debug memory consumption in word2vec (float64 to float32)
 * Develop configuration file infrastructure
 * Extract Wikipedia files in plain text, develop filters to maintain good text quality
-* Sceleton for webapp
+* Skeleton for web app
 * Refactoring of training instance generation
-* Debugging our net/architecture/code for issuse regarding our low precision and recall
+* Debugging our net/architecture/code for issues regarding our low precision and recall
 * Write program to generate all configurations for the experiments
 * Adapt experiment.sh and training.sh files
-* Continously run and monitor the experiments
+* Continuously run and monitor the experiments over christmas
 * Search for audio feature libraries to extract the pitch and energy levels, conversion of raw files and developed scripts for extraction
 * Run experiment with train and test from Wikipedia
-* Run experiments with infogain loss matrix to tackle class imbalance
+* Run experiments with info gain loss matrix to tackle class imbalance
 * Refactoring of audio feature generation
 * Audio deployment
-* Devlop executable fusion evaluation
+* Develop executable fusion evaluation
 * Double check evaluation results and chart plots
 * Final presentation 
 * Paper
@@ -90,9 +90,9 @@ _From here I forgot to do the daily tracking, below is a summary of the remainin
 * Refactoring the input parser
 * Web Demo
 * Presentation
-* Debugging our net/architecture/code for issuse regarding our low precision and recall
+* Debugging our net/architecture/code for issues regarding our low precision and recall
 * Several trainings to get the baseline
-* Continously run and monitor the experiments
+* Continously run and monitor the experiments over christmas
 * Converting xml and txt files into line format. POS Tags can be preprocessed and written to disk.
 * Main program gets only a config file as argument
 * Refactoring of line parser
