@@ -22,6 +22,27 @@
 * Create databases, run first experiment on server
 * Caffe Multi-class Precision and Recall
 
+
+* Caffe Multi-class Precision and Recall
+* Debug memory consumption in word2vec
+* Develop configuration file infrastructure
+* Extract Wikipedia files in plain text, develop filters to maintain good text quality
+* Sceleton for webapp
+* Refactoring of training instance generation
+* Debugging our net/architecture/code for issuse regarding our low precision and recall
+* Write program to generate all configurations for the experiments
+* Adapt experiment.sh and training.sh files
+* Continously run and monitor the experiments
+* Search for audio feature libraries to extract the pitch and energy levels, conversion of raw files and developed scripts for extraction
+* Run experiment with train and test from Wikipedia
+* Run experiments with infogain loss matrix to tackle class imbalance
+* Refactoring of audio feature generation
+* Audio deployment
+* Devlop executable fusion evaluation
+* Double check evaluation results and chart plots
+* Final presentation 
+* Paper
+
 #### Joseph
 
 * Read https://code.google.com/p/word2vec/
@@ -70,9 +91,10 @@
 * Presentation
 * Debugging our net/architecture/code for issuse regarding our low precision and recall
 * Several trainings to get the baseline
+* Continously run and monitor the experiments
 * Converting xml and txt files into line format. POS Tags can be preprocessed and written to disk.
 * Main program gets only a config file as argument
-* Refactroing of line parser
+* Refactoring of line parser
 * Preprocessing of POS-Tagging: Write data files with POS tags
 * Refactroing of sliding window: Punctuation pos can be at any position 
 * Debugging of Word2Vec: Use Float32 instead of Float64
