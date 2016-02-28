@@ -98,6 +98,11 @@
 * Generator usage to reduce memory consumption
 * Script to collect experiment results
 * Web demo model selection
+* use balanced data for trainings/testing including flag in config
+* json converter for prediciting results to demo
+* show pos tags in demo together with joseph
+* loading spinner in demo
+* fix selection options in demo
 * Demo writing results to file
 * Demo choose input text from existing files
 * Setup Demo on Server and fix availablility from outside
